@@ -1,0 +1,19 @@
+lazygit
+btop
+kitty
+
+# Install in script
+fzf
+zoxide
+ripgrep
+eza
+fd
+
+github-cli
+
+# GUIs
+Spotify
+
+# Webapps
+WhatsApp
+YouTube
