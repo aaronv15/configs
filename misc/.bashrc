@@ -8,6 +8,8 @@ alias py='python3'
 
 # Program aliases with args
 alias tmain="tmux new -As main"
+# Git aliases
+alias gst="git status"
 
 # Functional aliases
 alias refresh='source ~/.bashrc'
